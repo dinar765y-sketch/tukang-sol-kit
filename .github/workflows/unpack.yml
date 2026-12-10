@@ -14,9 +14,9 @@ jobs:
       - uses: actions/checkout@v4
       - name: Unpack the uploaded zip into the repo
         run: |
-          ls -la tukang-sol-kit.zip
-          unzip -o tukang-sol-kit.zip
-          rm tukang-sol-kit.zip
+          ls -la tukang-sol-kit-v2.zip
+          unzip -o tukang-sol-kit-v2.zip
+          rm tukang-sol-kit-v2.zip
           mkdir -p workflows-copy
           for f in .github/workflows/*.yml .github/workflows/*.yaml; do
             [ -e "$f" ] || continue
