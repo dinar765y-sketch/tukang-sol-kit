@@ -1,0 +1,16 @@
+[hook] Satu desa menertawakan Pak Karto karena menggali sumur di tengah musim hujan.
+[sungai] Sungai meluap. Sawah hijau. Air ada di mana-mana.
+[lurah] "Pak Karto, buat apa sumur?" kata Pak Lurah. "Air melimpah begini!"
+[warung] Ibu-ibu warung ikut tertawa. Anak-anak memanggilnya Pak Sumur.
+[gali] Pak Karto tidak menjawab. Dia cuma menggali. Satu meter. Dua meter. Tiga meter.
+[hari] Tujuh hari. Sepuluh hari. Tangannya lecet, talinya putus dua kali.
+[koin] Seorang pemuda melempar koin ke lubang. "Buat beli ember, Pak!"
+[dalam] Hari kedua puluh, sumurnya sepuluh meter. Tanah di dasar mulai basah.
+[berhenti] Lalu hujan berhenti. Sehari. Seminggu. Sebulan.
+[retak] Sungai menyusut. Sawah retak. Sumur-sumur warga mengering satu per satu.
+[antre] Seratus hari tanpa hujan. Warga berjalan tiga kilometer demi seember air.
+[penuh] Hanya satu sumur yang masih penuh. Sumur Pak Karto.
+[lurah2] Pak Lurah datang membawa jerigen. Dia berdiri lama di depan pagar.
+[isi] Pak Karto tidak berkata apa-apa. Dia menurunkan timba, lalu mengisi jerigen itu sampai penuh.
+[papan] Di samping sumur ada papan kecil: "Gratis. Bawa ember sendiri."
+[akhir] Anak-anak kembali memanggilnya Pak Sumur. Kali ini, tidak ada yang tertawa.
